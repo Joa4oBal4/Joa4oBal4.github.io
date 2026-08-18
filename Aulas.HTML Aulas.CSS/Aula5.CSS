@@ -1,0 +1,21 @@
+body{
+    background-color: black;
+}
+h1{
+background-color: rgb(0, 0, 0);
+color: blueviolet;
+}
+img{
+width: 100%;
+
+}
+h1{
+    text-align: center;
+ }
+ p{
+    text-align: center;
+    border: dashed beige;
+    background-color: rgb(71, 71, 71);
+    color: rgb(209, 209, 209);
+    padding: 10px;
+ }

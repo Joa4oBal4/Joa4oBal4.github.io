@@ -1,0 +1,35 @@
+/* 
+
+seletor{
+Atributo: valor;
+}
+
+"Deixe o paragrafo com a cor a cor vermelha."
+
+*/
+p{
+
+    color: rgb(255, 0, 0);
+    font-size: 16px;
+}
+
+h1{
+color: rgb(0, 0, 0);
+text-align: center;
+background-color: rgb(249, 255, 254);
+font-family: 'Comic Sans MS';
+border-radius: 50px;
+}
+
+body{
+ background-color: black;
+ 
+ 
+}
+
+img{
+    height: 250px;
+    width: 250px;
+    border-radius: 15px;
+    border: 5px  solid blue;
+}
